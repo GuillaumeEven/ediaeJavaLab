@@ -5,4 +5,5 @@
  * 
  */
 module Ediae {
+	requires junit;
 }

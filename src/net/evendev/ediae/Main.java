@@ -12,7 +12,7 @@ public class Main {
 		
 		System.out.println("Hello world");
 
-Scanner scan = new Scanner(System.in);
+		Scanner scan = new Scanner(System.in);
 		
 		// Create a menu to select one of the different exercices
 		ArrayList<String> mainEntries = new ArrayList<String>();
@@ -29,20 +29,22 @@ Scanner scan = new Scanner(System.in);
 				net.evendev.ediae.exercices.Main.main(args, scan);
 				break;
 			case 1:
-				PhoneBookMain.main(args, scan);
+				net.evendev.ediae.munchkin.Main.main(args, scan);
 				break;
 			case 2:
-				NumberSorterMain.main(args, scan);
+				// TODO fix monopoly app
+				net.evendev.ediae.monopoly.Monopoly.main(args, scan);
 				break;
 			case 3:
-				WordOccurenciesCounter.main(args, scan);
+				// TODO This call doesn't work
+				System.out.println("Ciao");
+				net.evendev.ediae.exercices.WordOccurenciesCounter.main(args, scan);
 				break;
 			default:
 			}
 			mainChoice = mainMenu.askForChoice();
 		}
 
-		
 
 		// ask if go on or not
 		

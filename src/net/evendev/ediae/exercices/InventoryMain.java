@@ -36,6 +36,7 @@ public class InventoryMain {
 		while (choice != menuEntries.size()-1) {
 			switch (choice) {
 			case 0: {
+				// TODO no data displayed
 				System.out.println(inventory.toString());
 				break;
 			}
