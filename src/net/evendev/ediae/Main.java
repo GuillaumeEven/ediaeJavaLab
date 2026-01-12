@@ -3,12 +3,8 @@ package net.evendev.ediae;
 import java.util.ArrayList;
 import java.util.Scanner;
 
-import net.evendev.ediae.exercices.InventoryMain;
-import net.evendev.ediae.exercices.NumberSorterMain;
-import net.evendev.ediae.exercices.PhoneBookMain;
-import net.evendev.ediae.exercices.WordCountMain;
-import net.evendev.ediae.exercices.WordOccurenciesCounter;
 import net.evendev.ediae.utils.Menu;
+import net.evendev.ediae.exercices.*;
 
 public class Main {
 
@@ -20,19 +16,17 @@ Scanner scan = new Scanner(System.in);
 		
 		// Create a menu to select one of the different exercices
 		ArrayList<String> mainEntries = new ArrayList<String>();
-		mainEntries.add("Count the number of words in a text");
-		mainEntries.add("Experiment the phone book programm");
-		mainEntries.add("Sort a list of numbers");
-		mainEntries.add("Count the number of occurrencies of words in a text");
-		mainEntries.add("Experiment the inventory programm");
-		mainEntries.add("Quit this progamm");
+		mainEntries.add("Explore the miscellaneous exercises completed");
+		mainEntries.add("Experiment with the Munchkin application");
+		mainEntries.add("Experiment with the Monopoly application");
+		mainEntries.add("Quit this program");
 		Menu mainMenu = new Menu(mainEntries, scan);
 		int mainChoice = mainMenu.askForChoice();
 		
 		while (mainChoice != mainEntries.size()-1) {
 			switch(mainChoice) {
 			case 0:
-				WordCountMain.main(args, scan);
+				net.evendev.ediae.exercices.Main.main(args, scan);
 				break;
 			case 1:
 				PhoneBookMain.main(args, scan);
@@ -42,9 +36,6 @@ Scanner scan = new Scanner(System.in);
 				break;
 			case 3:
 				WordOccurenciesCounter.main(args, scan);
-				break;
-			case 4:
-				InventoryMain.main(args, scan);
 				break;
 			default:
 			}
